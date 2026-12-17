@@ -5,6 +5,12 @@ An AI-powered email automation system built with **n8n, Gmail, OpenAI, Google Sh
 > **Portfolio project by Lawrence Ekanem**  
 > Category: AI Automation Engineering
 
+## Demo video
+
+[Watch or download the Project 01 walkthrough (MP4)](https://github.com/ekanemlawrencetech-prog/email-intelligence-deadline-tracker/blob/main/demo-video/Project01_Email-Intelligence_TikTok_1080x1920.mp4)
+
+> GitHub may download the MP4 instead of playing it inline. The video is also stored in the repository's `demo-video/` folder.
+
 ## Project overview
 
 Important tasks and deadlines can be buried in everyday email. This project automates the process of identifying actionable work, extracting deadline and urgency information, recording tasks, and notifying the user when a task needs attention.
