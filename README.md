@@ -69,6 +69,12 @@ Format Error Alert
 Telegram — Send Failure Alert
 ```
 
+## Video demonstration
+
+Watch the project walkthrough: [Project 01 — Email Intelligence & Deadline Tracker](demo-video/Project01_Email-Intelligence_TikTok_1080x1920.mp4)
+
+The original MP4 is included in the repository under `demo-video/`.
+
 ## Evidence
 
 ### Successful n8n execution
