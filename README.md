@@ -75,13 +75,13 @@ Telegram — Send Failure Alert
 
 The execution screenshot shows the main workflow completing successfully, with task items moving through validation, Google Sheets storage, processed-task recording, and the urgent-notification branch.
 
-![Successful n8n execution](assets/n8n-successful-execution.webp)
+![Successful n8n execution](17.12.2026_11.30.30_REC.png)
 
 ### Google Sheets task tracker
 
 The tracker screenshot shows extracted task summaries, sender details, deadlines, urgency levels, urgency reasons, and links to the original emails.
 
-![Google Sheets task tracker](assets/google-sheets-task-tracker.webp)
+![Google Sheets task tracker](17.12.2026_11.28.18_REC.png)
 
 ## Technology stack
 
